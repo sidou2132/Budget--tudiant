@@ -3,7 +3,7 @@
 Un petit utilitaire simple pour gérer son budget étudiant au quotidien. 
 
 ## 📖 Pourquoi ce mini-projet ?
-Réalisé en ** avril 2026**, ce programme m'a permis de pratiquer les bases du langage **C** de manière indépendante. L'objectif était de créer un outil rapide et fonctionnel pour le terminal.
+Réalisé en **avril 2026**, ce programme m'a permis de pratiquer les bases du langage **C** de manière indépendante. L'objectif était de créer un outil rapide et fonctionnel pour le terminal.
 
 ## 🛠️ Notions de base utilisées
 *   Entrées/Sorties avec `printf` et `scanf`.
